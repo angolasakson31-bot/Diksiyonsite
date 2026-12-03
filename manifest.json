@@ -1,7 +1,8 @@
 {
+  "id": "./",
   "name": "DiksiPro — Profesyonel Ses Eğitimi",
   "short_name": "DiksiPro",
-  "description": "9 haftalık profesyonel diksiyon ve ses eğitimi programı. Her gün ~10 dakika, 63 günde güçlü ve net bir ses.",
+  "description": "9 haftalık profesyonel diksiyon ve ses eğitimi programı. Her gün ~15–20 dakikalık düzenli pratikle daha net ve rahat konuşmaya yönelik bir program.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
