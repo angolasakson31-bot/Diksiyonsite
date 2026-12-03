@@ -11,10 +11,12 @@
 <meta property="og:description" content="9 haftalık profesyonel diksiyon programı. Her gün ~10 dakika, 63 günde güçlü ve net bir ses.">
 <meta property="og:type" content="website">
 <link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <title>DiksiPro</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#080b10;--s1:#0f1520;--s2:#16202e;--s3:#1e2d40;--gold:#c8a84b;--text:#dce6f0;--sub:#8fa3b8;--muted:#4a5d72;--border:#1e2d40;--green:#2e9e5e;--r:14px}
+:root{--bg:#080b10;--s1:#0f1520;--s2:#16202e;--s3:#1e2d40;--gold:#c8a84b;--text:#dce6f0;--sub:#8fa3b8;--muted:#8193a6;--border:#1e2d40;--green:#2e9e5e;--green-d:#1f7a46;--r:14px}
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{min-height:100dvh;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;overflow-x:hidden}
 
@@ -59,7 +61,7 @@ html,body{min-height:100dvh;background:var(--bg);color:var(--text);font-family:'
 .nav-sub{font-size:11px;color:var(--muted);margin-top:1px}
 
 .content{padding:16px 14px 120px;max-width:500px;margin:0 auto}
-.blabel{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:flex;align-items:center;gap:6px}
+.blabel{font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:flex;align-items:center;gap:6px}
 .blabel::after{content:'';flex:1;height:1px;background:var(--border)}
 
 /* NEFES */
@@ -82,7 +84,7 @@ html,body{min-height:100dvh;background:var(--bg);color:var(--text);font-family:'
 .rezo-step div{color:var(--sub)}
 .rezo-step strong{color:var(--text)}
 .rezo-note{font-size:12px;color:var(--muted);border-top:1px solid var(--border);padding-top:9px;line-height:1.55}
-.sec-title{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:14px 0 8px}
+.sec-title{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:14px 0 8px}
 
 /* ISINMA */
 .warm-card{background:var(--s1);border:1px solid var(--border);border-radius:var(--r);padding:16px 18px;margin-bottom:14px}
@@ -95,15 +97,15 @@ html,body{min-height:100dvh;background:var(--bg);color:var(--text);font-family:'
 
 
 /* TEKERLEME */
-.tek{background:var(--s1);border:1px solid var(--border);border-radius:var(--r);padding:16px 18px;margin-bottom:8px;position:relative;overflow:hidden}
+.tek{background:var(--s1);border:1px solid var(--border);border-radius:var(--r);padding:16px 18px;margin-bottom:8px;position:relative;overflow:hidden;overflow-wrap:anywhere;hyphens:auto}
 .tek::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--gold);opacity:.4;border-radius:3px 0 0 3px}
-.tek-no{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:9px}
+.tek-no{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:9px}
 .tek-text{font-size:18px;line-height:1.8;color:var(--text);font-weight:500;margin-bottom:12px}
 .tek-note{font-size:12px;color:var(--sub);border-top:1px solid var(--border);padding-top:10px;line-height:1.6;margin-bottom:10px}
 
 /* TUR BOX */
 .tur-box{background:var(--s2);border:1px solid var(--border);border-radius:10px;padding:11px 13px}
-.tur-title{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.tur-title{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
 .tur-rows{display:flex;flex-direction:column;gap:6px}
 .tur-row{display:flex;align-items:flex-start;gap:9px;font-size:12px;line-height:1.5}
 .tur-num{min-width:20px;height:20px;border-radius:50%;background:var(--s3);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:var(--gold);flex-shrink:0;margin-top:1px}
@@ -120,7 +122,7 @@ html,body{min-height:100dvh;background:var(--bg);color:var(--text);font-family:'
 .read-body p{margin-bottom:15px}
 .read-body p:last-child{margin-bottom:0}
 .read-vurgu{background:var(--s2);border:1px solid var(--border);border-radius:10px;padding:11px 13px;margin-top:14px}
-.read-vurgu-title{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+.read-vurgu-title{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
 .read-vurgu-rows{display:flex;flex-direction:column;gap:5px}
 .read-vurgu-row{font-size:12px;color:var(--sub);line-height:1.5;display:flex;align-items:flex-start;gap:7px}
 .read-vurgu-row span{color:var(--gold);font-weight:700;flex-shrink:0}
@@ -143,7 +145,7 @@ html,body{min-height:100dvh;background:var(--bg);color:var(--text);font-family:'
 .done-bar{position:fixed;bottom:0;left:0;right:0;padding:10px 14px 24px;background:linear-gradient(transparent,var(--bg) 38%)}
 .done-btn{display:block;width:100%;max-width:500px;margin:0 auto;padding:16px;border-radius:13px;border:none;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:700;cursor:pointer;transition:all .2s}
 .done-btn.active{background:var(--gold);color:#000}
-.done-btn.completed{background:var(--green);color:#fff}
+.done-btn.completed{background:var(--green-d);color:#fff}
 .done-btn.locked,.done-btn.past{background:var(--s2);color:var(--muted);border:1px solid var(--border);cursor:default}
 
 /* NEFES ZAMANLAYICİSİ */
@@ -160,6 +162,14 @@ html,body{min-height:100dvh;background:var(--bg);color:var(--text);font-family:'
 .tur-dot{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--border);background:var(--s3);cursor:pointer;transition:background .15s,border-color .15s,transform .1s;flex-shrink:0;-webkit-tap-highlight-color:transparent}
 .tur-dot:active{transform:scale(.88)}
 .tur-dot.active{background:var(--gold);border-color:var(--gold)}
+button.tur-dot{padding:0;font:inherit;color:inherit;appearance:none;-webkit-appearance:none}
+.tur-dot:focus-visible,.done-btn:focus-visible,.breath-btn:focus-visible,.nav-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tekrar-card{border-color:rgba(200,168,75,.45)}
+.breath-opt{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--sub);margin-top:10px;cursor:pointer}
+.kayit-metin{font-size:14px;line-height:1.7;color:var(--text);background:var(--s2);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin-bottom:10px}
+.bitis{background:var(--s1);border:1px solid var(--gold);border-radius:var(--r);padding:16px 18px;margin-bottom:12px;color:var(--text);font-size:14px;line-height:1.6}
+.gizlilik-link{display:block;text-align:center;font-size:12px;color:var(--muted);margin-top:14px}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 .tek-tekrar{font-size:11px;color:var(--gold);opacity:.85;margin:-4px 0 10px;line-height:1.5}
 .klasik-card .tek-no{color:var(--gold)}
 .ipucu-card{background:var(--s1);border:1px solid var(--border);border-radius:var(--r);padding:14px 18px;margin:14px 0 10px}
@@ -1168,7 +1178,7 @@ let tekState = {};
 
 // Google Play (TWA) sürümü: start_url "?kaynak=play" ile açılır; kişisel bölüm gizlenir
 const IS_PLAY = (function(){
-  const fromPlay = /[?&]kaynak=play\b/.test(location.search) ||
+  const fromPlay = /[?&]kaynak=play(&|$)/.test(location.search) ||
                    document.referrer.indexOf('android-app://com.diksipro.app') === 0;
   try{
     if(fromPlay) localStorage.setItem('diksipro_play','1');
@@ -1176,30 +1186,17 @@ const IS_PLAY = (function(){
   }catch(e){ return fromPlay; }
 })();
 
-// Daha önceki günlerde çalışılan benzer tekerlemeler (aralıklı tekrar etiketi için)
-function tekKelimeler(t){
-  return new Set(t.toLocaleLowerCase('tr').replace(/[^a-zçğıöşüâîû ]/g,' ').split(/\s+/).filter(Boolean));
+// Planlı tekrar: daha önceki bir günün tekerlemesi BİREBİR aynı hâliyle geri gelir.
+// Aralıklar 7, 14 ve 28 gün arasında döner (aralıklı tekrar); ilk hafta tekrar yoktur.
+const TEKRAR_ARALIK = [7, 14, 28];
+function tekrarSec(idx){
+  if(idx < 7) return null;
+  let ofs = TEKRAR_ARALIK[idx % TEKRAR_ARALIK.length];
+  while(ofs > idx) ofs = ofs / 2;          // 28 > idx ise 14'e, 14 > idx ise 7'ye düş
+  const gun = idx - ofs;
+  const liste = TEKERLEMELER[SETS[Math.floor(gun/7)]][gun % 7];
+  return {gun: gun, ara: ofs, t: liste[idx % liste.length]};
 }
-const TEKRAR_MAP = (function(){
-  const list = [];
-  SETS.forEach(function(set, w){
-    TEKERLEMELER[set].forEach(function(day, d){
-      day.forEach(function(t, i){ list.push({day: w*7+d, i: i, w: tekKelimeler(t.m)}); });
-    });
-  });
-  const map = {};
-  list.forEach(function(cur){
-    for(let k = 0; k < list.length; k++){
-      const prev = list[k];
-      if(prev.day >= cur.day) continue;
-      let inter = 0;
-      cur.w.forEach(function(x){ if(prev.w.has(x)) inter++; });
-      const j = inter / (cur.w.size + prev.w.size - inter);
-      if(j >= 0.5){ map[cur.day + '-' + cur.i] = prev.day; }
-    }
-  });
-  return map;
-})();
 
 // Takvim günü (yerel saat) — YYYY-MM-DD
 function dayKey(d){
@@ -1222,23 +1219,36 @@ function completedToday(){
 }
 
 // ── Ses kaydı ──
-let mediaRec = null, recChunks = [], recStream = null;
+// Karşılaştırma için her gün aynı metin okunur; ilk kayıt ayrıca saklanır.
+const KAYIT_METNI = 'Bu sabah erkenden kalktım. Pencereyi açınca serin bir rüzgâr yüzüme çarptı. Çayımı demledim, gazeteyi alıp balkona çıktım. Karşı apartmandan Jale Hanım\'ın şarkısı geliyordu; sesi sokakta yankılanıyordu. Hayat bazen bu kadar sade ve güzel.';
+let mediaRec = null, recChunks = [], recStream = null, recDay = null, recStarting = false;
+let kayitURLs = [];
+let _idb = null;
 function idb(){
-  return new Promise(function(res, rej){
+  if(_idb) return _idb;
+  _idb = new Promise(function(res, rej){
     try{
       const r = indexedDB.open('diksipro_kayit', 1);
       r.onupgradeneeded = function(){ r.result.createObjectStore('kayit'); };
-      r.onsuccess = function(){ res(r.result); };
-      r.onerror = function(){ rej(r.error); };
-    }catch(e){ rej(e); }
+      r.onsuccess = function(){
+        const db = r.result;
+        db.onversionchange = function(){ db.close(); _idb = null; };
+        res(db);
+      };
+      r.onerror = function(){ _idb = null; rej(r.error); };
+      r.onblocked = function(){ _idb = null; rej(new Error('blocked')); };
+    }catch(e){ _idb = null; rej(e); }
   });
+  return _idb;
 }
 function kayitKaydet(key, blob){
   return idb().then(function(db){
     return new Promise(function(res, rej){
       const tx = db.transaction('kayit','readwrite');
       tx.objectStore('kayit').put(blob, key);
-      tx.oncomplete = res; tx.onerror = function(){ rej(tx.error); };
+      tx.oncomplete = res;
+      tx.onerror = function(){ rej(tx.error); };
+      tx.onabort = function(){ rej(tx.error || new Error('abort')); };
     });
   });
 }
@@ -1246,61 +1256,134 @@ function kayitGetir(key){
   return idb().then(function(db){
     return new Promise(function(res, rej){
       const r = db.transaction('kayit','readonly').objectStore('kayit').get(key);
-      r.onsuccess = function(){ res(r.result || null); };
+      r.onsuccess = function(){ res(r.result === undefined ? null : r.result); };
       r.onerror = function(){ rej(r.error); };
     });
   });
 }
+function kayitlariSil(){
+  _idb = null;
+  try{ indexedDB.deleteDatabase('diksipro_kayit'); }catch(e){}
+}
 function kayitMsg(t){ const m = document.getElementById('kayitMsg'); if(m) m.textContent = t; }
+function kayitURLTemizle(){
+  kayitURLs.forEach(function(u){ try{ URL.revokeObjectURL(u); }catch(e){} });
+  kayitURLs = [];
+}
 function kayitGoster(elId, blob){
   const a = document.getElementById(elId);
   if(!a || !blob) return;
-  a.src = URL.createObjectURL(blob);
+  const u = URL.createObjectURL(blob);
+  kayitURLs.push(u);
+  a.src = u;
   a.style.display = 'block';
 }
-function toggleKayit(dayIdx){
+function kayitBtnGuncelle(kayitta){
   const btn = document.getElementById('kayitBtn');
+  if(!btn) return;
+  btn.textContent = kayitta ? '■ Kaydı Durdur' : '● Kayda Başla';
+  btn.classList.toggle('rec', !!kayitta);
+  btn.disabled = false;
+}
+function mikrofonuKapat(){
+  if(recStream){ recStream.getTracks().forEach(function(t){ t.stop(); }); recStream = null; }
+}
+// Kayıt sürerken başka güne geçilirse kayıt kaybolmaz: kaydedildiği güne saklanır.
+function kaydiBitir(){
+  if(mediaRec && mediaRec.state === 'recording'){ try{ mediaRec.stop(); }catch(e){ mikrofonuKapat(); } }
+}
+const KAYIT_SINIR_MS = 3 * 60 * 1000;   // en fazla 3 dakika
+let kayitZamanlayici = null;
+function toggleKayit(dayIdx){
+  if(recStarting) return;
   if(mediaRec && mediaRec.state === 'recording'){ mediaRec.stop(); return; }
-  if(!navigator.mediaDevices || !window.MediaRecorder){
+  if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder){
     kayitMsg('Bu tarayıcı ses kaydını desteklemiyor. Telefonunun ses kaydedicisini kullanabilirsin.');
     return;
   }
+  recStarting = true;
+  const btn = document.getElementById('kayitBtn');
+  if(btn) btn.disabled = true;
+  kayitMsg('Mikrofon açılıyor…');
   navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
-    recStream = stream; recChunks = [];
-    mediaRec = new MediaRecorder(stream);
-    mediaRec.ondataavailable = function(e){ if(e.data && e.data.size) recChunks.push(e.data); };
-    mediaRec.onstop = function(){
-      recStream.getTracks().forEach(function(t){ t.stop(); });
-      const blob = new Blob(recChunks, {type: mediaRec.mimeType || 'audio/webm'});
-      if(btn){ btn.textContent = '● Kayda Başla'; btn.classList.remove('rec'); }
-      kayitGoster('kayitBugun', blob);
-      kayitKaydet('gun-' + dayIdx, blob).then(function(){
-        kayitMsg('Kaydedildi. Dinle: hangi sesler net, hangileri yutuluyor?');
-      }).catch(function(){ kayitMsg('Kayıt dinlenebilir ama bu cihazda saklanamadı.'); });
+    recStarting = false;
+    // İzin beklenirken başka güne geçildiyse kaydı başlatma
+    if(state.currentDay !== dayIdx || !document.getElementById('kayitBtn')){
+      stream.getTracks().forEach(function(t){ t.stop(); });
+      return;
+    }
+    let rec;
+    try{ rec = new MediaRecorder(stream); }
+    catch(e){
+      stream.getTracks().forEach(function(t){ t.stop(); });
+      kayitBtnGuncelle(false);
+      kayitMsg('Bu cihazda ses kaydı başlatılamadı.');
+      return;
+    }
+    recStream = stream; recChunks = []; recDay = dayIdx; mediaRec = rec;
+    rec.ondataavailable = function(e){ if(e.data && e.data.size) recChunks.push(e.data); };
+    rec.onstop = function(){
+      clearTimeout(kayitZamanlayici);
+      mikrofonuKapat();
+      const gun = recDay;
+      const blob = new Blob(recChunks, {type: rec.mimeType || 'audio/webm'});
+      mediaRec = null; recDay = null;
+      const buradayiz = state.currentDay === gun;
+      if(buradayiz){ kayitBtnGuncelle(false); kayitGoster('kayitBugun', blob); }
+      if(!blob.size){ if(buradayiz) kayitMsg('Kayıt boş görünüyor, tekrar dene.'); return; }
+      kayitKaydet('gun-' + gun, blob).then(function(){
+        // İlk kayıt bir kez saklanır; sonraki kayıtlar onunla karşılaştırılır
+        return kayitGetir('ilk').then(function(ilk){
+          if(!ilk) return kayitKaydet('ilk', blob).then(function(){ return kayitKaydet('ilk-gun', gun); });
+        });
+      }).then(function(){
+        try{ if(navigator.storage && navigator.storage.persist) navigator.storage.persist(); }catch(e){}
+        if(state.currentDay === gun) kayitMsg('Kaydedildi. Dinle: hangi sesler net, hangileri yutuluyor?');
+      }).catch(function(){
+        if(state.currentDay === gun) kayitMsg('Kayıt dinlenebilir ama bu cihazda saklanamadı.');
+      });
     };
-    mediaRec.start();
-    if(btn){ btn.textContent = '■ Kaydı Durdur'; btn.classList.add('rec'); }
-    kayitMsg('Kaydediliyor… Tekerlemeyi ve metnin ilk paragrafını oku.');
-  }).catch(function(){
-    kayitMsg('Mikrofon izni verilmedi. Tarayıcı ayarlarından mikrofona izin verebilirsin.');
+    rec.start(1000);
+    kayitZamanlayici = setTimeout(kaydiBitir, KAYIT_SINIR_MS);
+    kayitBtnGuncelle(true);
+    kayitMsg('Kaydediliyor… Yukarıdaki kayıt metnini oku.');
+  }).catch(function(e){
+    recStarting = false;
+    if(state.currentDay !== dayIdx) return;
+    kayitBtnGuncelle(false);
+    const ad = e && e.name;
+    if(ad === 'NotAllowedError' || ad === 'SecurityError')
+      kayitMsg(IS_PLAY ? 'Mikrofon izni verilmedi. Uygulama menüsündeki site ayarlarından mikrofona izin verebilirsin.'
+                       : 'Mikrofon izni verilmedi. Tarayıcı ayarlarından bu siteye mikrofon izni verebilirsin.');
+    else if(ad === 'NotFoundError') kayitMsg('Mikrofon bulunamadı.');
+    else if(ad === 'NotReadableError') kayitMsg('Mikrofon şu an başka bir uygulama tarafından kullanılıyor.');
+    else kayitMsg('Mikrofon açılamadı. Sayfayı yenileyip tekrar dene.');
   });
 }
 function kayitlariYukle(dayIdx){
-  kayitGetir('gun-' + dayIdx).then(function(b){ kayitGoster('kayitBugun', b); }).catch(function(){});
-  if(dayIdx > 0){
-    kayitGetir('gun-0').then(function(b){
-      if(b){ kayitGoster('kayitIlk', b); const l = document.getElementById('kayitIlkLbl'); if(l) l.style.display = 'block'; }
-    }).catch(function(){});
-  }
+  kayitGetir('gun-' + dayIdx).then(function(b){
+    if(state.currentDay === dayIdx) kayitGoster('kayitBugun', b);
+  }).catch(function(){});
+  Promise.all([kayitGetir('ilk'), kayitGetir('ilk-gun')]).then(function(r){
+    const b = r[0], g = r[1];
+    if(!b || state.currentDay !== dayIdx || g === dayIdx) return;
+    kayitGoster('kayitIlk', b);
+    const l = document.getElementById('kayitIlkLbl');
+    if(l){ l.textContent = 'İlk kaydın (' + ((typeof g === 'number' ? g : 0) + 1) + '. gün):'; l.style.display = 'block'; }
+  }).catch(function(){});
 }
 
 // ── Nefes zamanlayıcısı ──
 let breathInterval = null;
 // 4-2-6: kontrollü ve uzun nefes verme alıştırması
 const BREATH_DURATIONS = [4, 2, 6];
-const BREATH_PHASES    = ['Nefes Al','Tut','Ver'];
+const BREATH_PHASES    = ['Nefes Al','Bekle','Ver'];
 const BREATH_COLORS    = ['#2e9e5e','#c8a84b','#5b8fc9'];
 let breathSt = {phase:0, count:BREATH_DURATIONS[0], set:1};
+let breathNoHold = false;   // beklemesiz (4-0-6) seçenek: astım vb. için
+try{ breathNoHold = localStorage.getItem('diksipro_beklemesiz') === '1'; }catch(e){}
+function setBeklemesiz(v){ breathNoHold = !!v; try{ localStorage.setItem('diksipro_beklemesiz', v ? '1' : '0'); }catch(e){} }
+function breathDur(ph){ return (breathNoHold && ph === 1) ? 0 : BREATH_DURATIONS[ph]; }
 
 function toggleBreath(){
   if(breathInterval){ stopBreath(); } else { startBreath(); }
@@ -1327,6 +1410,7 @@ function breathTick(){
   breathSt.count--;
   if(breathSt.count <= 0){
     breathSt.phase++;
+    if(breathSt.phase === 1 && breathDur(1) === 0) breathSt.phase = 2;
     if(breathSt.phase > 2){
       breathSt.phase = 0;
       breathSt.set++;
@@ -1336,11 +1420,11 @@ function breathTick(){
         const btn = document.getElementById('breathBtn');
         const disp = document.getElementById('breathDisplay');
         if(disp) disp.style.display = 'none';
-        if(btn){ btn.textContent = '✓ 5 Set Tamamlandı'; btn.disabled = true; }
+        if(btn){ btn.textContent = '✓ 5 set tamamlandı · tekrar başlat'; }
         return;
       }
     }
-    breathSt.count = BREATH_DURATIONS[breathSt.phase];
+    breathSt.count = breathDur(breathSt.phase);
   }
   updateBreathDisplay();
 }
@@ -1363,25 +1447,55 @@ function toggleTekDot(key, dotIdx){
   if(!cont || !row) return;
   cont.querySelectorAll('.tur-dot').forEach(function(d, i){
     d.classList.toggle('active', i < tekState[key]);
+    d.setAttribute('aria-pressed', i < tekState[key] ? 'true' : 'false');
   });
   row.classList.toggle('tur-done', tekState[key] >= 5);
 }
 
+function yeniState(){ return {started:false, currentDay:0, completedDays:[], completedAt:{}, streak:0}; }
+// Kayıtlı veri bozuk ya da eksikse uygulama çökmesin: alanları doğrula ve düzelt
+function normalizeState(x){
+  const st = yeniState();
+  if(!x || typeof x !== 'object') return st;
+  st.started = x.started === true;
+  if(Array.isArray(x.completedDays)){
+    const seen = {};
+    x.completedDays.forEach(function(d){
+      d = Number(d);
+      if(Number.isInteger(d) && d >= 0 && d <= 62 && !seen[d]){ seen[d] = 1; st.completedDays.push(d); }
+    });
+  }
+  if(x.completedAt && typeof x.completedAt === 'object'){
+    Object.keys(x.completedAt).forEach(function(k){
+      if(!isNaN(new Date(x.completedAt[k]).getTime())) st.completedAt[k] = x.completedAt[k];
+    });
+  }
+  const cd = Number(x.currentDay);
+  st.currentDay = Number.isInteger(cd) && cd >= 0 ? cd : 0;
+  return st;
+}
+let depolamaHatasi = false;
 function loadState(){
-  const s = localStorage.getItem("diksipro_v3");
-  if(s) state = JSON.parse(s);
+  try{
+    const s = localStorage.getItem("diksipro_v3");
+    state = normalizeState(s ? JSON.parse(s) : null);
+  }catch(e){ state = yeniState(); }
+  state.currentDay = Math.min(state.currentDay, maxUnlocked());
 }
 function saveState(){
-  localStorage.setItem("diksipro_v3", JSON.stringify(state));
+  try{ localStorage.setItem("diksipro_v3", JSON.stringify(state)); depolamaHatasi = false; }
+  catch(e){ depolamaHatasi = true; }
 }
 function startProgram(){
-  state = {started:true, currentDay:0, completedDays:[], streak:0};
+  state = yeniState(); state.started = true;
   saveState();
   showMain();
 }
 function showMain(){
   document.getElementById("scSetup").style.display = "none";
   document.getElementById("scMain").style.display = "block";
+  // Uygulama açılınca sıradaki (bugünün) güne git
+  state.currentDay = maxUnlocked();
   renderDay(state.currentDay);
 }
 function maxUnlocked(){
@@ -1394,6 +1508,7 @@ function navigate(dir){
   const next = state.currentDay + dir;
   if(next < 0 || next > mu) return;
   state.currentDay = next;
+  saveState();
   renderDay(next);
 }
 function markDone(){
@@ -1412,7 +1527,9 @@ function markDone(){
 
 function renderDay(idx){
   if(breathInterval){ clearInterval(breathInterval); breathInterval = null; }
-  if(mediaRec && mediaRec.state === 'recording'){ mediaRec.onstop = null; mediaRec.stop(); if(recStream) recStream.getTracks().forEach(function(t){ t.stop(); }); }
+  kaydiBitir();
+  kayitURLTemizle();
+  idx = Math.max(0, Math.min(62, Number(idx) || 0));
   tekState = {};
   state.streak = computeStreak();
   const mu = maxUnlocked();
@@ -1423,7 +1540,6 @@ function renderDay(idx){
   const weekIdx = Math.floor(idx/7);
   const dayInWeek = idx%7;
   const set = SETS[weekIdx];
-  const setWeek = (weekIdx%3)+1;
   const teks = TEKERLEMELER[set][dayInWeek];
   const metin = METINLER[idx];
   const siir = SIIRLER[idx] || SIIRLER[SIIRLER.length-1];
@@ -1436,7 +1552,7 @@ function renderDay(idx){
   // Week dots
   const dotsEl = document.getElementById("wdots");
   dotsEl.innerHTML = "";
-  const ws = Math.floor(mu/7)*7;
+  const ws = Math.floor(idx/7)*7;   // görüntülenen günün haftası
   for(let d = ws; d < ws+7 && d <= 62; d++){
     const wd = document.createElement("div");
     const dDone = state.completedDays.includes(d);
@@ -1460,11 +1576,15 @@ function renderDay(idx){
   else if(isDone){ btn.className="done-btn completed"; btn.textContent="✓ Tamamlandı"; }
   else if(isActive){ btn.className="done-btn active"; btn.textContent="✓ Bugünü Tamamladım"; }
   else{ btn.className="done-btn past"; btn.textContent="Geçmiş gün"; }
+  btn.disabled = !isActive;
 
   // Content
   const c = document.getElementById("content");
   c.innerHTML = "";
 
+  if(depolamaHatasi) c.innerHTML += '<div class="gun-not">Bu tarayıcıda ilerleme kaydedilemiyor (depolama kapalı ya da dolu). Sayfayı kapatınca ilerlemen kaybolabilir.</div>';
+  if(state.completedDays.length >= 63 && idx === 62)
+    c.innerHTML += '<div class="bitis"><strong>🎉 63 günlük programı tamamladın!</strong><br>Kazandığın alışkanlığı korumak için haftada birkaç gün nefes, ısınma ve okuma bölümlerine devam et. İlk kaydınla bugünkü kaydını karşılaştırmayı unutma. Programa baştan başlamak istersen aşağıdaki “Sıfırla” düğmesini kullanabilirsin.</div>';
   if(isDone) c.innerHTML += '<div class="done-banner">✓ Bu günü tamamladın 🎉</div>';
   if(isActive && idx > 0 && completedToday())
     c.innerHTML += '<div class="gun-not">Bugün bir günü zaten tamamladın. İstersen devam edebilirsin; ama bir sonraki günü yarına bırakmak daha kalıcı öğrenme sağlar — uykuda beyin bugünkü pratiği pekiştirir.</div>';
@@ -1482,8 +1602,9 @@ function renderDay(idx){
     '<div class="nefes-note">Amaç: cümle boyunca havayı eşit dağıtmayı öğrenmek. Başın dönerse ara ver. Astım ya da kalp-damar rahatsızlığın varsa 2. adımı (bekleme) atla.</div>' +
     '<div class="breath-timer">' +
       '<button class="breath-btn" id="breathBtn" onclick="toggleBreath()">▶ Zamanlayıcıyı Başlat</button>' +
+      '<label class="breath-opt"><input type="checkbox" onchange="setBeklemesiz(this.checked)"' + (breathNoHold ? ' checked' : '') + '> Beklemesiz (4-0-6) — astım ya da kalp-damar rahatsızlığın varsa</label>' +
       '<div class="breath-display" id="breathDisplay" style="display:none">' +
-        '<div class="breath-phase" id="breathPhase">Nefes Al</div>' +
+        '<div class="breath-phase" id="breathPhase" aria-live="polite">Nefes Al</div>' +
         '<div class="breath-count" id="breathCount">4</div>' +
         '<div class="breath-set" id="breathSet">Set 1 / 5</div>' +
       '</div>' +
@@ -1555,7 +1676,7 @@ function renderDay(idx){
       const key = keyBase + '-' + j;
       let dots = '';
       for(let d = 0; d < 5; d++){
-        dots += '<div class="tur-dot" onclick="toggleTekDot(\'' + key + '\',' + d + ')"></div>';
+        dots += '<button type="button" class="tur-dot" aria-pressed="false" aria-label="' + lbl[0] + ', tekrar ' + (d+1) + '" onclick="toggleTekDot(\'' + key + '\',' + d + ')"></button>';
       }
       turRowsHtml +=
         '<div class="tur-row" id="trow-' + key + '">' +
@@ -1574,12 +1695,13 @@ function renderDay(idx){
       '<div class="tur-rows">' + turRowsHtml + '</div></div></div>';
   }
   teks.forEach(function(t, i){
-    const prevDay = TEKRAR_MAP[idx + '-' + i];
-    const tekrarHtml = (prevDay !== undefined)
-      ? '<div class="tek-tekrar">↻ Aralıklı tekrar: bunu ' + (prevDay+1) + '. günde de çalıştın. Aynı tekerlemeye günler sonra dönmek kalıcılığı artırır — bu kez daha akıcı olmalı.</div>'
-      : '';
-    c.innerHTML += tekKart(t, 'Tekerleme ' + (i+1), idx + '-' + i, '', tekrarHtml);
+    c.innerHTML += tekKart(t, 'Tekerleme ' + (i+1), idx + '-' + i, '', '');
   });
+  const tk = tekrarSec(idx);
+  if(tk){
+    c.innerHTML += tekKart(tk.t, '↻ Tekrar · ' + (tk.gun+1) + '. günden', idx + '-r', 'tekrar-card',
+      '<div class="tek-tekrar">Bu tekerlemeyi ' + tk.ara + ' gün önce çalıştın. Aynı malzemeye aralıklarla dönmek, öğrendiğini korumana yardımcı olur — bu kez daha akıcı olmalı.</div>');
+  }
   const kl = KLASIK[idx % KLASIK.length];
   c.innerHTML += tekKart(kl, 'Klasik Tekerleme · Bonus', idx + '-k', 'klasik-card', '');
   c.innerHTML += '<div class="warm-note" style="border:none;margin:4px 2px 0">İpucu: Hızlı turda tekerlemeler arasında karışık geç (1 → 2 → 3 → 1 → 2 → 3…). Karışık tekrar ilk başta daha zor gelir ama öğrendiklerini daha kalıcı yapar.</div>';
@@ -1606,12 +1728,13 @@ function renderDay(idx){
   // 7. SES KAYDI
   c.innerHTML += '<div class="kayit-card">' +
     '<div class="blabel">Kendini Dinle</div>' +
-    '<div class="kayit-sub">Bugünün ilk tekerlemesini ve metnin ilk paragrafını kaydet, sonra dinle. Kendi sesini dışarıdan duymak, hataları fark etmenin en hızlı yoludur. 1. günün kaydı saklanır; ilerlemeni onunla karşılaştırabilirsin. Kayıtlar yalnızca bu cihazda kalır.</div>' +
+    '<div class="kayit-sub">Aşağıdaki metni her gün aynı şekilde kaydet, sonra dinle. Kendi sesini dışarıdan duymak, hataları fark etmenin etkili bir yoludur. İlk kaydın saklanır; aynı metni okuduğun için ilerlemeni onunla karşılaştırabilirsin. Kayıtlar yalnızca bu cihazda kalır (en fazla 3 dakika).</div>' +
+    '<div class="kayit-metin">' + KAYIT_METNI + '</div>' +
     '<div class="kayit-btns"><button class="breath-btn kayit-btn" id="kayitBtn" onclick="toggleKayit(' + idx + ')">● Kayda Başla</button></div>' +
     '<audio class="kayit-audio" id="kayitBugun" controls style="display:none"></audio>' +
-    '<div class="kayit-lbl" id="kayitIlkLbl" style="display:none">1. günün kaydı:</div>' +
+    '<div class="kayit-lbl" id="kayitIlkLbl" style="display:none">İlk kaydın:</div>' +
     '<audio class="kayit-audio" id="kayitIlk" controls style="display:none"></audio>' +
-    '<div class="kayit-msg" id="kayitMsg"></div>' +
+    '<div class="kayit-msg" id="kayitMsg" aria-live="polite"></div>' +
     '</div>';
 
   // 8. SES SAĞLIĞI
@@ -1631,14 +1754,21 @@ function renderDay(idx){
     '<div class="tug-poem">' + siir.s.replace(/\n/g, '<br>') + '</div>' +
     '</div>');
   c.innerHTML += tugHtml +
-    '<div class="install-wrap"><button class="install-btn" onclick="installPrompt()">⊕ Ana Ekrana Ekle</button><button class="reset-btn" onclick="resetProgram()">↺ Sıfırla</button></div>';
+    '<div class="install-wrap">' + (IS_PLAY ? '' : '<button class="install-btn" onclick="installPrompt()">⊕ Ana Ekrana Ekle</button>') + '<button class="reset-btn" onclick="resetProgram()">↺ Sıfırla</button></div>' +
+    '<a class="gizlilik-link" href="gizlilik.html">Gizlilik politikası</a>';
   kayitlariYukle(idx);
 }
 
 function resetProgram(){
-  if(!confirm("Tüm ilerleme silinecek. Emin misin?")) return;
-  localStorage.removeItem("diksipro_v3");
-  state = {started:false, currentDay:0, completedDays:[], streak:0};
+  if(!confirm("Tüm ilerleme ve ses kayıtların silinecek. Emin misin?")) return;
+  stopBreath();
+  if(mediaRec){ mediaRec.onstop = null; try{ mediaRec.stop(); }catch(e){} mediaRec = null; }
+  clearTimeout(kayitZamanlayici);
+  mikrofonuKapat();
+  kayitURLTemizle();
+  kayitlariSil();
+  try{ localStorage.removeItem("diksipro_v3"); }catch(e){}
+  state = yeniState();
   document.getElementById("scMain").style.display = "none";
   document.getElementById("scSetup").style.display = "flex";
 }
@@ -1661,7 +1791,14 @@ function installPrompt(){
 loadState();
 if(IS_PLAY){ const ts = document.getElementById('tugSetup'); if(ts) ts.style.display = 'none'; }
 if(state.started) showMain();
-if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
+if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(function(){});
+// Uygulama arka planda gece yarısını geçerse seri rozetini güncelle
+document.addEventListener('visibilitychange', function(){
+  if(document.visibilityState !== 'visible' || !state.started) return;
+  state.streak = computeStreak();
+  const n = document.getElementById('streakN'); if(n) n.textContent = state.streak;
+  const b = document.getElementById('streakBadge'); if(b) b.className = 'streak' + (state.streak > 0 ? ' hot' : '');
+});
 </script>
 </body>
 </html>
