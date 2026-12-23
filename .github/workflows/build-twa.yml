@@ -42,7 +42,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y librsvg2-bin jq
-          npm install -g @bubblewrap/cli@latest
+          npm install -g @bubblewrap/cli@1.28.1
 
       - name: Generate PNG icons from SVG
         run: |
@@ -109,7 +109,7 @@ jobs:
           # Play her yuklemede daha buyuk bir versionCode ister; run_number her calismada artar.
           CODE=$((100 + ${{ github.run_number }}))
           jq --argjson c "$CODE" --arg n "1.0.${{ github.run_number }}" \
-            '.appVersionCode = $c | .appVersionName = $n' twa-manifest.json > twa-ci.json && mv twa-ci.json twa-manifest.json
+            '.appVersionCode = $c | .appVersion = $n' twa-manifest.json > twa-ci.json && mv twa-ci.json twa-manifest.json
           echo "versionCode=$CODE versionName=1.0.${{ github.run_number }}"
 
       - name: Generate Android project (non-interactive)

@@ -1,6 +1,8 @@
 // Sürümü her içerik güncellemesinde artır — eski önbellek silinir
-const CACHE = 'diksipro-v3';
-const ASSETS = ['./', './index.html', './manifest.json', './gizlilik.html', './icons/icon-192.png', './icons/icon-512.png'];
+const CACHE = 'diksipro-v4';
+// Sayfa zorunlu: indirilemezse kurulum iptal olur ve eski önbellek korunur
+const SAYFA = './index.html';
+const ASSETS = ['./manifest.json', './gizlilik.html', './icons/icon-192.png', './icons/icon-512.png'];
 // Uygulamanın ana sayfası (scope kökü veya index.html)
 const ROOT = new URL('./', self.registration.scope).pathname;
 function anaSayfaMi(url){
@@ -10,14 +12,15 @@ function anaSayfaMi(url){
 
 self.addEventListener('install', e => {
   self.skipWaiting();
-  // Bir dosya eksik olsa bile kurulum başarısız olmasın
-  e.waitUntil(caches.open(CACHE).then(c => Promise.all(ASSETS.map(a => c.add(a).catch(() => {})))));
+  // Yardımcı dosyalardan biri eksik olsa bile kurulum başarısız olmasın
+  e.waitUntil(caches.open(CACHE).then(c => c.add(new Request(SAYFA, {cache: 'reload'}))
+    .then(() => Promise.all(ASSETS.map(a => c.add(a).catch(() => {}))))));
 });
 
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => k.startsWith('diksipro-') && k !== CACHE).map(k => caches.delete(k))))
       .then(() => clients.claim())
   );
 });
@@ -36,7 +39,8 @@ self.addEventListener('fetch', e => {
           caches.open(CACHE).then(c => c.put('./index.html', copy));
         }
         return res;
-      }).catch(() => caches.match(req, {ignoreSearch: true}).then(r => r || caches.match('./index.html')))
+      }).catch(() => anaSayfaMi(req.url) ? caches.match(SAYFA)
+        : caches.match(req, {ignoreSearch: true}).then(r => r || caches.match(SAYFA)))
     );
     return;
   }
